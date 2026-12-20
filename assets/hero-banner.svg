@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E151C"/>
+      <stop offset="55%" stop-color="#17121A"/>
+      <stop offset="100%" stop-color="#151828"/>
+    </linearGradient>
+    <radialGradient id="glowWine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 65) rotate(25) scale(360 190)">
+      <stop offset="0%" stop-color="#C8436E" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C8436E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCobalt" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 80) rotate(-18) scale(340 200)">
+      <stop offset="0%" stop-color="#4A6DF0" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#4A6DF0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="60" y1="210" x2="860" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E86F8F" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#E7CBA9" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#89A4FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E86F8F"/>
+      <stop offset="50%" stop-color="#E7CBA9"/>
+      <stop offset="100%" stop-color="#89A4FF"/>
+    </linearGradient>
+    <clipPath id="clipCard">
+      <rect width="900" height="330" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect width="900" height="330" fill="url(#bg)"/>
+    <rect width="900" height="330" fill="url(#glowWine)"/>
+    <rect width="900" height="330" fill="url(#glowCobalt)"/>
+
+    <!-- Flowing soft editorial ribbon -->
+    <path d="M -30 200 C 170 250, 300 45, 520 110 C 700 162, 770 30, 930 68"
+          stroke="url(#ribbon)" stroke-width="36" stroke-linecap="round" opacity="0.22"/>
+    <path d="M -30 200 C 170 250, 300 45, 520 110 C 700 162, 770 30, 930 68"
+          stroke="url(#ribbon)" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Top hairline gradient strip -->
+    <rect width="900" height="4" fill="url(#topBar)"/>
+
+    <!-- Status pill top-right -->
+    <rect x="596" y="28" width="268" height="30" rx="15" fill="#2A1D26" stroke="#E86F8F" stroke-opacity="0.45"/>
+    <circle cx="614" cy="43" r="4" fill="#E86F8F"/>
+    <text x="626" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#F8E8EE">OPEN TO EXPLORING THE WORLD :D</text>
+
+    <!-- Kicker -->
+    <text x="42" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#E7CBA9">PRODUCT MANAGER · DIGITAL LENDING &amp; APPLIED AI</text>
+
+    <!-- Main editorial headline -->
+    <text x="42" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" fill="#FAF7F2" letter-spacing="-0.5">Vandana Ajay Dubey</text>
+    <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#DDD4CE">
+      Building <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#F298B2">0-to-1</tspan> consumer fintech &amp; <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#9CB4FF">AI products</tspan> that earn trust — not eye-rolls.
+    </text>
+    <text x="42" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B6ABA7">
+      IIM Bodh Gaya MBA · 4 yrs scaling consumer lending at TVS Credit Services · Co-builder of Ank (useank.in)
+    </text>
+
+    <!-- Divider -->
+    <line x1="42" y1="194" x2="858" y2="194" stroke="#FFFFFF" stroke-opacity="0.10"/>
+
+    <!-- 4 Glass KPI Tiles -->
+    <g transform="translate(42, 212)">
+      <rect width="194" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.045" stroke="#E86F8F" stroke-opacity="0.28"/>
+      <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#F298B2">TVS CREDIT · 0→1</text>
+      <text x="16" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#FAF7F2">~₹6 Cr/mo</text>
+      <text x="16" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C4B9B5">Personal loans (4.5× YoY)</text>
+    </g>
+
+    <g transform="translate(250, 212)">
+      <rect width="194" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.045" stroke="#89A4FF" stroke-opacity="0.28"/>
+      <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#9CB4FF">FUNNEL IMPACT</text>
+      <text x="16" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#FAF7F2">+4.6 pp</text>
+      <text x="16" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C4B9B5">Disbursal-to-lead lift</text>
+    </g>
+
+    <g transform="translate(458, 212)">
+      <rect width="194" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.045" stroke="#E7CBA9" stroke-opacity="0.30"/>
+      <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#E7CBA9">VOICE ROLLOUT</text>
+      <text x="16" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#FAF7F2">2.1× Growth</text>
+      <text x="16" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C4B9B5">Post lead-qualification launch</text>
+    </g>
+
+    <g transform="translate(666, 212)">
+      <rect width="192" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.045" stroke="#F298B2" stroke-opacity="0.32"/>
+      <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#F298B2">CO-BUILT 0→1 AI</text>
+      <text x="16" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#FAF7F2">Ank · Live</text>
+      <text x="16" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C4B9B5">Privacy-first finance (useank.in)</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="328.5" rx="21.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+</svg>
