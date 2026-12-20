@@ -1,19 +1,19 @@
 <div align="center">
 
 <a href="https://vandanaajaydubey111.github.io">
-  <img src="./assets/hero-banner.svg" alt="Vandana Ajay Dubey — Product Manager" width="100%" />
+  <img src="./assets/hero-v2.svg" alt="Vandana Ajay Dubey — Product Manager" width="100%" />
 </a>
 
 <br />
 
 <h3>
-  <a href="https://vandanaajaydubey111.github.io">Live Portfolio ↗</a>
+  <a href="https://vandanaajaydubey111.github.io">Live&nbsp;Portfolio&nbsp;↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://useank.in">Ank (useank.in) ↗</a>
+  <a href="https://useank.in">Ank&nbsp;(useank.in)&nbsp;↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://vandanaajaydubey111.github.io/assets/pdfs/Vandana_Ajay_Dubey_PM_Resume.pdf">Resume PDF ↓</a>
+  <a href="https://vandanaajaydubey111.github.io/assets/pdfs/Vandana_Ajay_Dubey_PM_Resume.pdf">Resume&nbsp;PDF&nbsp;↓</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/vandanaajaydubey111">LinkedIn ↗</a>
+  <a href="https://www.linkedin.com/in/vandanaajaydubey111">LinkedIn&nbsp;↗</a>
 </h3>
 
 <br />
@@ -27,15 +27,15 @@
 <br />
 
 <p align="center">
-  <a href="https://useank.in"><img src="./assets/card-ank.svg" alt="Ank — Privacy-First AI Personal Finance" width="48%" /></a>
+  <a href="https://useank.in"><img src="./assets/ank-v2.svg" alt="Ank — Privacy-First AI Personal Finance" width="48%" /></a>
   &nbsp;
-  <a href="https://vandanaajaydubey111.github.io/demos/pronto/demand-flow.html"><img src="./assets/card-pronto.svg" alt="Pronto — Peak-Hour Reliability" width="48%" /></a>
+  <a href="https://vandanaajaydubey111.github.io/demos/pronto/demand-flow.html"><img src="./assets/pronto-v2.svg" alt="Pronto — Peak-Hour Reliability" width="48%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/card-dazzl.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
+  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/dazzl-v2.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
   &nbsp;
-  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/card-seller-lens.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
+  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/seller-lens-v2.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
 </p>
 
 <br />
