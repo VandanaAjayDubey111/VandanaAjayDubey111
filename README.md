@@ -33,9 +33,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/dazzl-v3.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
+  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/dazzl-v4.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
   &nbsp;
-  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/seller-lens-v3.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
+  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/seller-lens-v4.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
 </p>
 
 <br />
