@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="176" viewBox="0 0 436 176" fill="none">
+  <rect x="0.75" y="0.75" width="434.5" height="174.5" rx="14" fill="#F6E5EA" stroke="#DFC2CB" stroke-width="1.5"/>
+
+  <!-- Subtle Bookplate Oversized Editorial Numeral -->
+  <text x="412" y="96" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-style="italic" fill="#942346" fill-opacity="0.12">01</text>
+
+  <!-- Clean Editorial Header Rule -->
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#942346">SHIPPED 0 → 1 · AI FINTECH</text>
+  <line x1="26" y1="46" x2="290" y2="46" stroke="#1E1418" stroke-opacity="0.13" stroke-width="1"/>
+
+  <!-- Crisp Title & Copy -->
+  <text x="26" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#1E1418">Ank (useank.in)</text>
+  <text x="26" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#4D3A41">Privacy-first statement intelligence — zero logins or OTPs.</text>
+
+  <!-- Crisp Minimal Action Line -->
+  <text x="26" y="149" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#942346">TRY LIVE APP  →</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="238" viewBox="0 0 900 238" fill="none">
+  <rect x="0.75" y="0.75" width="898.5" height="236.5" rx="16" fill="#F6F1E9" stroke="#DDD3C5" stroke-width="1.5"/>
+
+  <!-- Fine Swiss Editorial Top Hairline Grid -->
+  <line x1="44" y1="54" x2="856" y2="54" stroke="#1E171D" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#6E5D55">PRODUCT MANAGER  ·  DIGITAL LENDING &amp; APPLIED AI</text>
+  <text x="856" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#9A284A">OPEN TO EXPLORING THE WORLD :D</text>
+
+  <!-- Main Print Masthead Typography -->
+  <text x="44" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="400" fill="#1B151A" letter-spacing="-0.8">Vandana Ajay Dubey</text>
+
+  <!-- Quiet Editorial Subtitle -->
+  <text x="44" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#463C40">
+    Building <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#9A284A">0-to-1</tspan> consumer fintech &amp; <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#213D99">AI products</tspan> that earn trust — not eye-rolls.
+  </text>
+
+  <!-- Subtle Right Architectural Edition Mark -->
+  <line x1="726" y1="80" x2="726" y2="196" stroke="#1E171D" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="748" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#7B6B63">EDITION</text>
+  <text x="748" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1B151A">2026</text>
+  <text x="748" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#7B6B63">SCALE</text>
+  <text x="748" y="180" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#9A284A">~₹6 Cr/mo</text>
+
+  <!-- Bottom hairline -->
+  <line x1="44" y1="208" x2="856" y2="208" stroke="#1E171D" stroke-opacity="0.10" stroke-width="1"/>
+</svg>

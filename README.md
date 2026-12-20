@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://vandanaajaydubey111.github.io">
-  <img src="./assets/hero-v2.svg" alt="Vandana Ajay Dubey — Product Manager" width="100%" />
+  <img src="./assets/hero-v3.svg" alt="Vandana Ajay Dubey — Product Manager" width="100%" />
 </a>
 
 <br />
@@ -27,15 +27,15 @@
 <br />
 
 <p align="center">
-  <a href="https://useank.in"><img src="./assets/ank-v2.svg" alt="Ank — Privacy-First AI Personal Finance" width="48%" /></a>
+  <a href="https://useank.in"><img src="./assets/ank-v3.svg" alt="Ank — Privacy-First AI Personal Finance" width="48%" /></a>
   &nbsp;
-  <a href="https://vandanaajaydubey111.github.io/demos/pronto/demand-flow.html"><img src="./assets/pronto-v2.svg" alt="Pronto — Peak-Hour Reliability" width="48%" /></a>
+  <a href="https://vandanaajaydubey111.github.io/demos/pronto/demand-flow.html"><img src="./assets/pronto-v3.svg" alt="Pronto — Peak-Hour Reliability" width="48%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/dazzl-v2.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
+  <a href="https://dazzl-fv1.netlify.app"><img src="./assets/dazzl-v3.svg" alt="Dazzl — AI Beauty Passport" width="48%" /></a>
   &nbsp;
-  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/seller-lens-v2.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
+  <a href="https://vandanaajaydubey111.github.io/demos/seller-lens/index.html"><img src="./assets/seller-lens-v3.svg" alt="Seller Lens — Profit Diagnostics" width="48%" /></a>
 </p>
 
 <br />
